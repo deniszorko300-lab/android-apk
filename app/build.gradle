@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.roblox.universaltool'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.roblox.universaltool'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '2.0'
+    }
+}
